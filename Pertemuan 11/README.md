@@ -474,9 +474,9 @@ Akun untuk uji coba:
 | Email                 | Password   | Role         |
 | --------------------- | ---------- | ------------ |
 | `admin@smk.id`        | `admin123` | Admin        |
-| *(isi email siswa 1)* | *(isi)*    | Calon siswa  |
-| *(isi email siswa 2)* | *(isi)*    | Calon siswa  |
-| *(isi email siswa 3)* | *(isi)*    | Calon siswa  |
+| `nawangramadhan@gmai.com` | `nawang123`    | Calon siswa  |
+| `eminaminah@gmail.com` | `emina123`    | Calon siswa  |
+| `abelfergani@gmail.com` | `abel123`   | Calon siswa  |
 
 Password akun admin bawaan sebaiknya segera diganti setelah aplikasi dipakai.
 
@@ -507,7 +507,7 @@ Hal yang belum termasuk dalam ruang lingkup MVP: pembayaran online, integrasi Da
 
 * Rancangan dan spesifikasi sistem: dokumen *Product Requirements Document PPDB Online SMK Nusantara* pada mata kuliah Web Back End.
 * Palet warna: referensi gambar *Education & Learning Gradient Palette*.
-* Foto hero: *(isi sumber foto)*.
-* Logo: *(isi sumber logo)*.
+* Foto hero: Didapatkan dari Internet.
+* Logo: Didapatkan dari Internet.
 * Jenis huruf: Plus Jakarta Sans melalui Google Fonts.
 * Framework: Bootstrap 5.3.3.
