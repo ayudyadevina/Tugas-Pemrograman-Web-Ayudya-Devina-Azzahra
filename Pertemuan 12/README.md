@@ -197,27 +197,13 @@ Aplikasi dikembangkan menggunakan:
 4. Buka `koneksi.php` dan sesuaikan `$username` dan `$password` jika berbeda (secara bawaan `root` dan kosong).
 5. Buka `http://localhost/crud_upload/` di browser.
 
-## 11. Pengujian
-
-Pengujian dilakukan secara manual. Kolom hasil diisi setelah setiap skenario dicoba.
-
-| No | Pengujian                  | Kriteria Keberhasilan                                          | Hasil |
-| -- | -------------------------- | -------------------------------------------------------------- | ----- |
-| 1  | Tambah data dengan foto    | Data tampil di tabel dan file foto ada di folder `images/`     |       |
-| 2  | Unggah file bukan gambar   | Ditolak dengan pesan "Foto harus berformat JPG atau PNG"       |       |
-| 3  | Unggah foto lebih dari 2 MB | Ditolak dengan pesan ukuran maksimal 2 MB                     |       |
-| 4  | Ubah data tanpa ganti foto | Data berubah, foto lama tetap tampil                           |       |
-| 5  | Ubah data dengan foto baru | Foto baru tampil, file foto lama terhapus dari folder          |       |
-| 6  | Hapus data                 | Baris hilang dari tabel dan file foto terhapus dari folder     |       |
-| 7  | Jenis kelamin pada form ubah | Pilihan radio sesuai dengan data yang tersimpan              |       |
-
-## 12. Dokumentasi
+## 11. Dokumentasi
 
 Aplikasi ini dijalankan secara lokal dan belum di-deploy ke hosting publik. Seluruh halaman didokumentasikan melalui tangkapan layar pada folder `screenshots/`.
 
 Hal yang belum termasuk dalam ruang lingkup: login dan pembagian hak akses, pencarian dan pagination data, pengubahan ukuran foto otomatis menjadi 3 x 4, serta perlindungan token CSRF.
 
-## 13. Kredit
+## 12. Kredit
 
 * Materi dan studi kasus: blog Fajar Baskoro, *Membuat Upload Pas Foto Pelengkap Pendaftaran*.
 * Referensi kode: mynotescode.com, *Cara Membuat CRUD Plus Upload Gambar dengan PHP dan MySQL*.
