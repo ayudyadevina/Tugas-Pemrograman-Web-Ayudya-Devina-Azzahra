@@ -355,12 +355,12 @@ Akun untuk uji coba:
 | No | Pengujian                                      | Kriteria Keberhasilan                                              | Hasil |
 | -- | ---------------------------------------------- | ------------------------------------------------------------------ | ----- |
 | 1  | Tambah pengguna                                | Akun tersimpan dengan password ter-hash dan muncul di daftar       |    ✅  |
-| 2  | Validasi form pengguna                         | Password kurang dari 8 karakter, email ganda, email tidak valid, dan nama kosong ditolak dengan pesan |       |
+| 2  | Validasi form pengguna                         | Password kurang dari 8 karakter, email ganda, email tidak valid, dan nama kosong ditolak dengan pesan |     ✅  |
 | 3  | Ubah pengguna tanpa mengisi password           | Nama dan role berubah, password lama tetap berlaku                 |     ✅  |
 | 4  | Ubah pengguna dengan password baru             | Login dengan password baru berhasil                                |     ✅  |
 | 5  | Pencarian pengguna                             | Pencarian nama, email, dan ID menampilkan data yang sesuai         |      ✅ |
 | 6  | Filter role                                    | Hanya pengguna dengan role terpilih yang tampil                    |    ✅   |
-| 7  | Pagination                                     | Data dibagi 10 per halaman dan pencarian tetap terbawa             |       |
+| 7  | Pagination                                     | Data dibagi 10 per halaman dan pencarian tetap terbawa             |  ✅     |
 | 8  | Hapus pengguna tanpa riwayat                   | Akun terhapus dari daftar dan dari database                        |     ✅  |
 | 9  | Hapus akun sendiri                             | Ditolak dengan pesan                                               |   ✅    |
 | 10 | Hapus akun siswa yang sudah mendaftar          | Ditolak dengan pesan                                               |   ✅    |
@@ -369,12 +369,12 @@ Akun untuk uji coba:
 | 13 | Login tiap role                                | Admin, panitia, verifikator, dan siswa masuk ke halaman awal yang sesuai | ✅  |
 | 14 | Panitia membuka halaman pengguna, log, dan dashboard | Muncul halaman 403                                           |    ✅   |
 | 15 | Panitia melihat detail pendaftar               | Data tampil tanpa tombol ubah status                               |    ✅   |
-| 16 | Verifikator mengubah status pendaftaran        | Status berubah dan tercatat di riwayat status                      |       |
+| 16 | Verifikator mengubah status pendaftaran        | Status berubah dan tercatat di riwayat status                      |   ✅    |
 | 17 | Verifikator membuka halaman pengguna           | Muncul halaman 403                                                 |     ✅  |
 | 18 | Siswa membuka halaman admin lewat URL          | Muncul halaman 403                                                 |  ✅     |
 | 19 | Siswa membuka berkas milik siswa lain          | Ditolak (403)                                                      |    ✅   |
 | 20 | Pengguna yang belum login membuka halaman terproteksi | Dialihkan ke halaman login                                  |   ✅    |
-| 21 | Admin mengubah role pengguna yang sedang login | Request berikutnya pengguna itu langsung mengikuti role baru       |       |
+| 21 | Admin mengubah role pengguna yang sedang login | Request berikutnya pengguna itu langsung mengikuti role baru       |    ✅   |
 | 22 | Hapus akun tanpa token CSRF                    | Permintaan ditolak                                                 |    ✅   |
 | 23 | Log aktivitas                                  | Login, logout, tambah, ubah, hapus, dan ubah status tercatat       |    ✅   |
 | 24 | Input mengandung tag HTML atau karakter SQL    | Tampil sebagai teks biasa dan tidak merusak query                  |    ✅   |
