@@ -1,3 +1,10 @@
+| Keterangan | Isi                  |
+| ---------- | -------------------- |
+| Nama       | Ayudya Devina Azzahra|
+| NRP        | 5025251101           |
+| Kelas      | Pemrograman Web B    |
+| Tahun      | 2026                 |
+
 # PPDB Online SMK Nusantara
 
 **PPDB Online SMK Nusantara** adalah aplikasi web Penerimaan Peserta Didik Baru yang memungkinkan calon siswa mendaftar secara daring, sedangkan admin sekolah memverifikasi pendaftaran, mengelola seleksi, dan membuat laporan melalui dashboard. Website ini dibuat sebagai tugas proyek mata kuliah **Web Back End** dengan arsitektur tiga lapis (3 tier), yaitu HTML/CSS/JavaScript dengan Bootstrap 5 sebagai lapisan tampilan, PHP sebagai lapisan logika bisnis, dan MySQL sebagai lapisan data.
