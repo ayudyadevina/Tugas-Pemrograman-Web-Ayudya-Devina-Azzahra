@@ -1,3 +1,10 @@
+| Keterangan | Isi                  |
+| ---------- | -------------------- |
+| Nama       | Ayudya Devina Azzahra|
+| NRP        | 5025251101           |
+| Kelas      | Pemrograman Web B    |
+| Tahun      | 2026                 |
+
 # Lembar: Website Baca Buku di Sore Hari
 
 **Lembar** merupakan website sederhana bertema membaca buku yang terdiri dari tiga halaman, yaitu halaman konten (beranda), halaman login, dan halaman register. Website ini dibuat sebagai tugas proyek latihan Bootstrap untuk menerapkan sistem grid, komponen siap pakai, dan desain yang responsif di berbagai ukuran layar.
