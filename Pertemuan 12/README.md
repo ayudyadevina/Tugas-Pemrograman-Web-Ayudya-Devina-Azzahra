@@ -1,3 +1,10 @@
+| Keterangan | Isi                  |
+| ---------- | -------------------- |
+| Nama       | Ayudya Devina Azzahra|
+| NRP        | 5025251101           |
+| Kelas      | Pemrograman Web B    |
+| Tahun      | 2026                 |
+
 # CRUD Data Siswa dengan Upload Pas Foto
 
 **CRUD Data Siswa dengan Upload Pas Foto** adalah aplikasi web sederhana untuk mengelola data siswa baru yang dilengkapi fitur unggah pas foto. Pengguna dapat menambah, melihat, mengubah, dan menghapus data siswa, sedangkan foto yang diunggah disimpan pada folder server dan namanya dicatat pada database. Aplikasi ini dibuat sebagai tugas mata kuliah **Pemrograman Web** dengan PHP (PDO) sebagai lapisan logika dan MySQL sebagai lapisan data.
